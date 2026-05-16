@@ -1,0 +1,154 @@
+@import "/static/Navbar.css";
+
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fafafa;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(to right, #222, #444);
+    color: #fff;
+    text-align: center;
+    height: 100px; /* 👈 Very small header */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.4rem; /* smaller title */
+    margin: 0;
+    line-height: 1.2;
+    padding: 20px;
+}
+
+header p {
+    font-size: 0.8rem;
+    margin: 0;
+    color: #ccc;
+}
+
+/* Container */
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 2rem auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Section Titles */
+h2 {
+    color: #363129;
+    border-left: 4px solid #363129;
+    padding-left: 10px;
+    margin-bottom: 0.8rem;
+}
+
+/* Intro Section */
+.intro p {
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+/* Contact Form */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+.contact-form label {
+    margin-top: 1rem;
+    font-weight: 500;
+}
+.contact-form input,
+.contact-form textarea {
+    margin-top: 0.5rem;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #363129;
+}
+.contact-form button {
+    margin-top: 1.5rem;
+    padding: 0.9rem;
+    background: #363129;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.contact-form button:hover {
+    background: #363129;
+}
+
+/* Contact Info */
+.contact-info .info-box {
+    background: #f7f7f7;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    line-height: 1.8;
+}
+.contact-info a {
+    color: #363129;
+    text-decoration: none;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Social Section */
+.social {
+    text-align: center;
+    margin-top: 2rem;
+}
+.social p {
+    color: #555;
+}
+.social .icons {
+    margin-top: 1rem;
+}
+.social .icons a {
+    margin: 0 10px;
+    display: inline-block;
+}
+.social .icons img {
+    width: 30px;
+    transition: transform 0.3s ease;
+}
+.social .icons img:hover {
+    transform: scale(1.2);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #111;
+    color: #fff;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .container {
+        width: 90%;
+        padding: 1.5rem;
+    }
+}
